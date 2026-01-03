@@ -1,0 +1,90 @@
+body {
+  background-color: beige;
+}
+#main{
+  display: flex;
+  
+}
+#ip1{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: none;
+    padding-left: 8px;
+    font-size: 12px;
+    height: 30px;
+    width: 200px;
+}
+#inputWarn{
+    margin-top: 2px;
+    font-size: 7px;
+    margin-left: 8px;
+    height: 10px;
+    color: red;
+
+}
+input::placeholder{
+    font-size: 12px;
+}
+input:focus{
+    outline: none;
+}
+#gameContainer{
+  margin-top: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 70px;
+}
+.buttonContainer {
+  display: flex;
+  width: 330px;
+  flex-wrap: wrap;
+}
+.buttons {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  border: 0.5px solid black;
+  background-color:aliceblue;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-size: 32px;
+  cursor: pointer;
+}
+#resetBtn{
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 0.5px solid black;
+    height: 25px;
+    width: 100px;
+}
+p{
+    height: 20px;
+}
+#gameName{
+  margin-bottom: 0px;
+}
+#playingMsg {
+  margin-top: 0px;
+  height: 25px;
+  color: red;
+}
+#msgWarn{
+margin-top: 50px;
+}
+#msgResult{
+  margin-top: 50px;
+  width: 300px;
+}
+#addBtn{
+  height: 32px;
+  margin-left: 0px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border: none;
+  background-color: white;
+}
+#inputAddBtn{
+  display: flex;
+}
