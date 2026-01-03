@@ -27,3 +27,39 @@ This project is created to practice **DOM manipulation, JavaScript logic, and us
 
 ## 📂 Project Structure
 
+
+---
+
+## ⚙️ How to Run
+
+1. Clone or download the repository
+2. Open `index.html` in your browser
+3. Enter both player names
+4. Start playing 🎉
+
+---
+
+## 🧠 Concepts Used
+
+- DOM Selection & Manipulation
+- Event Listeners
+- Conditional Logic
+- Arrays & Functions
+- Game State Handling
+
+---
+
+## 📌 Future Improvements
+
+- 🎨 Better UI & animations  
+- 🤖 Single Player (AI mode)  
+- 📊 Scoreboard  
+- 📱 Responsive design  
+
+---
+
+## 👨‍💻 Author
+
+**Anmol Panchal**  
+Frontend & JavaScript Learner  
+Learning by building projects 🚀
